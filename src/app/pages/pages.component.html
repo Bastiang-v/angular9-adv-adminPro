@@ -1,19 +1,30 @@
 <div id="main-wrapper">
   <app-header></app-header>
+
   <app-sidebar></app-sidebar>
+
   <div class="page-wrapper">
     <div class="container-fluid">
+      <!-- Breadcrumbs -->
       <app-breadcrumbs></app-breadcrumbs>
-      <div class="row">
+
+      <!-- Mi sistema de rutas -->
+      <router-outlet></router-outlet>
+      <!-- <div class="row">
         <div class="col-12">
           <div class="card">
-            <div class="card-body">
-              <router-outlet></router-outlet>
-            </div>
+            <div class="card-body"></div>
           </div>
         </div>
-      </div>
+      </div> -->
     </div>
-    <footer class="footer">© 2026 Admin Pro by wrappixel.com</footer>
+
+    <!-- ============================================================== -->
+    <!-- footer -->
+    <!-- ============================================================== -->
+    <footer class="footer">© 20xx Admin Pro by wrappixel.com</footer>
+    <!-- ============================================================== -->
+    <!-- End footer -->
+    <!-- ============================================================== -->
   </div>
 </div>
